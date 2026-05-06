@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Tajawal", "Plus Jakarta Sans", system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif;
+}
+
+html[lang="en"] {
+  --font-sans: "Plus Jakarta Sans", "Tajawal", system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: #ffffff;
+  color: #1a212c;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Section anchor offset for sticky header */
+.scroll-anchor {
+  scroll-margin-top: 6rem;
+}
+
+/* Dotted background pattern used in hero sections */
+.bg-dotted {
+  background-image: radial-gradient(
+    rgba(24, 57, 100, 0.08) 1px,
+    transparent 1px
+  );
+  background-size: 22px 22px;
+}
+
+/* Reusable subtle ring focus */
+.focus-ring:focus-visible {
+  outline: 2px solid #1dc0df;
+  outline-offset: 2px;
+  border-radius: 8px;
+}

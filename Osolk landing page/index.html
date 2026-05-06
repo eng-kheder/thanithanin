@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أصولك — نظام إدارة الأصول الثابتة | مبني على أفضل الممارسات الدولية</title>
+  <meta name="description" content="أصولك — نظام إدارة الأصول الثابتة للمنشآت الصحية. مبني على أفضل الممارسات الدولية لإدارة الأصول، مع طبقة كاملة للمسؤولية الشخصية: عهد موثّقة، مناقلات إلكترونية بين الموظفين، وإخلاء طرف رقمي، وتقارير لحظية." />
+  <meta name="keywords" content="إدارة الأصول الثابتة المستشفيات, نظام عهدة الأصول, إخلاء طرف إلكتروني, مناقلات داخلية, جرد المستشفيات رقمي, المسؤولية الشخصية للعهدة, تتبع أعطال الأجهزة الطبية, تقارير الأصول" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Tajawal', 'system-ui', 'sans-serif'] },
+          colors: {
+            primary: {
+              50:  '#e9eef5',
+              100: '#c8d4e4',
+              200: '#9fb2cd',
+              300: '#7691b6',
+              400: '#52759f',
+              500: '#345c89',
+              600: '#264a73',
+              700: '#1d4070',
+              800: '#183964',
+              900: '#0e2747',
+            },
+            secondary: {
+              50:  '#e6f9fc',
+              100: '#c4f1f8',
+              200: '#9be7f1',
+              300: '#6cdcea',
+              400: '#3fcfe4',
+              500: '#1DC0DF',
+              600: '#16a3bf',
+              700: '#11829a',
+              800: '#0c6275',
+              900: '#074250',
+            },
+          },
+          boxShadow: {
+            soft: '0 10px 30px -10px rgba(24, 57, 100, 0.20)',
+            glow: '0 0 40px -8px rgba(29, 192, 223, 0.45)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="styles.css?v=8" />
+</head>
+<body class="font-sans bg-white text-slate-800 antialiased">
+
+  <!-- ============== Navbar ============== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 bg-white/85 backdrop-blur border-b border-slate-100 transition">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#home" class="flex items-baseline gap-2 select-none">
+          <div class="leading-none">
+            <div class="text-2xl font-extrabold text-primary-800 brand-name">
+              أصولك
+            </div>
+            <div class="text-[11px] text-slate-500 tracking-wide" dir="ltr">
+              osol<span class="text-secondary-500 font-bold">k</span>
+            </div>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+          <a href="#about" class="hover:text-primary-700 transition">عن النظام</a>
+          <a href="#features" class="hover:text-primary-700 transition">المميزات</a>
+          <a href="#benefits" class="hover:text-primary-700 transition">فوائد عملية</a>
+          <a href="#accountability" class="hover:text-primary-700 transition">المسؤولية الشخصية</a>
+          <a href="#standards" class="hover:text-primary-700 transition">المعايير الدولية</a>
+          <a href="#how" class="hover:text-primary-700 transition">كيف نساعدك</a>
+          <a href="#contact" class="hover:text-primary-700 transition">تواصل</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary-800 hover:bg-primary-900 text-white text-sm font-bold transition">
+            اطلب عرضاً
+          </a>
+          <button id="menuBtn" class="md:hidden p-2 rounded-lg border border-slate-200" aria-label="القائمة">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobileMenu" class="hidden md:hidden pb-4">
+        <nav class="flex flex-col gap-2 text-sm">
+          <a href="#about" class="px-3 py-2 rounded-lg hover:bg-slate-50">عن النظام</a>
+          <a href="#features" class="px-3 py-2 rounded-lg hover:bg-slate-50">المميزات</a>
+          <a href="#benefits" class="px-3 py-2 rounded-lg hover:bg-slate-50">فوائد عملية</a>
+          <a href="#accountability" class="px-3 py-2 rounded-lg hover:bg-slate-50">المسؤولية الشخصية</a>
+          <a href="#standards" class="px-3 py-2 rounded-lg hover:bg-slate-50">المعايير الدولية</a>
+          <a href="#how" class="px-3 py-2 rounded-lg hover:bg-slate-50">كيف نساعدك</a>
+          <a href="#lifecycle" class="px-3 py-2 rounded-lg hover:bg-slate-50">دورة الأصل</a>
+          <a href="#contact" class="px-3 py-2 rounded-lg hover:bg-slate-50">تواصل</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============== Hero ============== -->
+  <section id="home" class="relative pt-28 pb-20 overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-primary-50/60 via-white to-white"></div>
+    <div class="absolute -top-24 -start-24 w-96 h-96 bg-secondary-200/40 rounded-full blur-3xl -z-10"></div>
+    <div class="absolute top-40 -end-32 w-96 h-96 bg-primary-100/60 rounded-full blur-3xl -z-10"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-50 text-secondary-700 text-xs font-bold border border-secondary-100">
+            <span class="w-1.5 h-1.5 bg-secondary-500 rounded-full"></span>
+            مصمم خصيصاً للمنشآت الصحية
+          </span>
+
+          <!-- البراند: عربي كبير + إنجليزي كبير مع k ملوّن -->
+          <div class="mt-6">
+            <div class="text-6xl sm:text-7xl lg:text-[7rem] font-black text-primary-800 leading-[0.95] brand-name">أصولك</div>
+            <div class="mt-3 text-4xl sm:text-5xl lg:text-6xl font-black leading-none brand-en" dir="ltr">
+              <span class="text-primary-800">osol</span><span class="text-secondary-500">k</span>
+            </div>
+          </div>
+
+          <h1 class="mt-7 text-2xl sm:text-3xl lg:text-4xl font-extrabold text-primary-800 leading-tight">
+            نظام إدارة العهد الثابتة
+            <span class="block mt-2 text-xl sm:text-2xl text-slate-500 font-bold">في منشأتك الصحية</span>
+          </h1>
+
+          <p class="mt-6 text-lg text-slate-600 leading-relaxed max-w-2xl">
+            من استلام الأصل وترميزه، إلى تعيين العهدة وتتبع التحويلات والبلاغات الميدانية وحتى التكهين —
+            كل شيء في منصة عربية واحدة، مع موافقات إلكترونية وتقارير لحظية وإشعارات فورية.
+          </p>
+
+          <!-- شريط الثقة -->
+          <div class="mt-6 flex flex-wrap gap-x-5 gap-y-2 items-center text-sm text-slate-700 max-w-2xl">
+            <div class="flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-secondary-500 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              <span>مبني على أفضل الممارسات الدولية</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-secondary-500 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              <span>مسؤولية شخصية موثّقة لكل عهدة</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-secondary-500 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              <span>مناقلات وإخلاء طرف إلكتروني</span>
+            </div>
+          </div>
+
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary-800 hover:bg-primary-900 text-white font-bold shadow-soft transition">
+              اطلب عرضاً تجريبياً
+              <svg class="w-4 h-4 rtl-flip" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="#features" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white hover:bg-slate-50 text-primary-800 border border-primary-200 font-bold transition">
+              تعرّف على المميزات
+            </a>
+          </div>
+
+          <div class="mt-10 grid grid-cols-3 gap-4 max-w-lg">
+            <div>
+              <div class="text-3xl font-extrabold text-primary-800">14</div>
+              <div class="text-xs text-slate-500 mt-1">دور وظيفي مدعوم</div>
+            </div>
+            <div>
+              <div class="text-3xl font-extrabold text-primary-800">5</div>
+              <div class="text-xs text-slate-500 mt-1">مراحل لدورة حياة الأصل</div>
+            </div>
+            <div>
+              <div class="text-3xl font-extrabold text-primary-800">١٠٠٪</div>
+              <div class="text-xs text-slate-500 mt-1">واجهة عربية كاملة</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero illustration card -->
+        <div class="relative">
+          <div class="absolute inset-0 bg-gradient-to-tr from-secondary-200/40 to-primary-50 rounded-3xl rotate-3"></div>
+          <div class="relative bg-white border border-slate-100 rounded-3xl shadow-soft p-6">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+              <div class="flex items-center gap-2">
+                <div class="w-3 h-3 rounded-full bg-rose-300"></div>
+                <div class="w-3 h-3 rounded-full bg-amber-300"></div>
+                <div class="w-3 h-3 rounded-full bg-emerald-300"></div>
+              </div>
+              <div class="text-xs text-primary-700 font-bold brand-name">
+                لوحة تحكم أصولك
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 mt-4">
+              <div class="bg-primary-50 rounded-xl p-3">
+                <div class="text-[10px] text-primary-700 font-bold">إجمالي العهد</div>
+                <div class="text-xl font-extrabold text-primary-800 mt-1">2,847</div>
+              </div>
+              <div class="bg-emerald-50 rounded-xl p-3">
+                <div class="text-[10px] text-emerald-700 font-bold">نشطة</div>
+                <div class="text-xl font-extrabold text-emerald-800 mt-1">2,103</div>
+              </div>
+              <div class="bg-secondary-50 rounded-xl p-3">
+                <div class="text-[10px] text-secondary-700 font-bold">في المستودع</div>
+                <div class="text-xl font-extrabold text-secondary-800 mt-1">521</div>
+              </div>
+            </div>
+
+            <div class="mt-4 space-y-2">
+              <div class="flex items-center justify-between p-3 rounded-lg bg-slate-50">
+                <div class="flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-primary-100 flex items-center justify-center text-primary-700 font-bold">A</div>
+                  <div>
+                    <div class="text-sm font-bold text-slate-800">جهاز سونار محمول</div>
+                    <div class="text-xs text-slate-500">قسم الأشعة — د. أحمد المالكي</div>
+                  </div>
+                </div>
+                <span class="text-[10px] px-2 py-1 rounded-full bg-emerald-100 text-emerald-700 font-bold">نشطة</span>
+              </div>
+              <div class="flex items-center justify-between p-3 rounded-lg bg-slate-50">
+                <div class="flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-secondary-100 flex items-center justify-center text-secondary-700 font-bold">B</div>
+                  <div>
+                    <div class="text-sm font-bold text-slate-800">طلب نقل عهدة</div>
+                    <div class="text-xs text-slate-500">بانتظار موافقة مدير المستودعات</div>
+                  </div>
+                </div>
+                <span class="text-[10px] px-2 py-1 rounded-full bg-amber-100 text-amber-700 font-bold">معلّق</span>
+              </div>
+              <div class="flex items-center justify-between p-3 rounded-lg bg-slate-50">
+                <div class="flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-rose-100 flex items-center justify-center text-rose-700 font-bold">C</div>
+                  <div>
+                    <div class="text-sm font-bold text-slate-800">بلاغ ميداني — تالف</div>
+                    <div class="text-xs text-slate-500">سرير كهربائي — قسم الباطنية</div>
+                  </div>
+                </div>
+                <span class="text-[10px] px-2 py-1 rounded-full bg-rose-100 text-rose-700 font-bold">جديد</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== About ============== -->
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-50 text-secondary-700 text-xs font-bold border border-secondary-100">عن النظام</span>
+        <h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-primary-800">
+          منصّة عربية واحدة لإدارة كل أصول منشأتك الصحية
+        </h2>
+        <p class="mt-5 text-lg text-slate-600 leading-relaxed">
+          <strong class="text-primary-800 brand-name">أصولك</strong>
+          نظام صُمّم خصيصاً للمستشفيات والمراكز الصحية، يغطي دورة حياة الأصل الكاملة من الاستلام والترميز،
+          مروراً بتعيين العهد ونقلها بين الموظفين والأقسام، ووصولاً إلى الإسقاط والتكهين النهائي —
+          مع توثيق كامل لكل عملية ولكل مستخدم.
+        </p>
+      </div>
+
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl border border-slate-100 hover:border-secondary-200 hover:shadow-soft transition bg-white">
+          <div class="w-12 h-12 rounded-xl bg-primary-50 text-primary-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7l9-4 9 4-9 4-9-4z M3 7v10l9 4 9-4V7"/></svg>
+          </div>
+          <h3 class="font-extrabold text-lg text-primary-800">جرد دقيق ومحدّث</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            كل أصل في منشأتك يحمل رمز فريد و QR، ويعرف موقعه الفعلي ومستعهده الأساسي والثانوي في كل لحظة.
+          </p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-100 hover:border-secondary-200 hover:shadow-soft transition bg-white">
+          <div class="w-12 h-12 rounded-xl bg-secondary-50 text-secondary-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="font-extrabold text-lg text-primary-800">موافقات إلكترونية موثّقة</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            سير عمل ثنائي المستوى لكل عملية — تعيين، نقل، إسقاط، تكهين — بتصعيد تلقائي وانتهاء صلاحية مضبوط.
+          </p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-100 hover:border-secondary-200 hover:shadow-soft transition bg-white">
+          <div class="w-12 h-12 rounded-xl bg-primary-50 text-primary-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5h2M5 11h14M5 17h14M9 5v14"/></svg>
+          </div>
+          <h3 class="font-extrabold text-lg text-primary-800">تقارير جاهزة للاعتماد</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            تقارير عربية احترافية بصيغة PDF و Excel — جرد، إخلاء طرف، حركة العهد، وأكثر — في ضغطة زر.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Practical Benefits ============== -->
+  <section id="benefits" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-50 text-secondary-700 text-xs font-bold border border-secondary-100">فوائد عملية مباشرة</span>
+        <h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-primary-800">
+          نتائج تشعر بها من أول أسبوع
+        </h2>
+        <p class="mt-4 text-slate-600 leading-relaxed">
+          النظام يحوّل عمل يومي مرهق إلى عمليات سريعة وموثّقة — جرد بضغطة، قرارات في دقائق، وأجوبة فورية لأي سؤال إداري أو مالي.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- 1: جرد سريع وتقارير لحظية -->
+        <div class="bg-gradient-to-br from-white to-primary-50/40 border border-primary-100 rounded-2xl p-6 hover:shadow-soft transition flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-primary-800 text-white flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-6h13M9 11l-6 6 6 6M3 5h18"/></svg>
+          </div>
+          <h3 class="font-extrabold text-primary-800 text-lg">جرد سريع وتقارير جاهزة</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">
+            احصل على تقرير الجرد الكامل بضغطة واحدة — بصيغة PDF أو Excel — بدلاً من أيام من العمل اليدوي على ملفات متفرقة.
+          </p>
+          <div class="mt-4 pt-3 border-t border-primary-100/50 flex items-center gap-1.5 text-[11px] text-primary-700 font-bold">
+            <svg class="w-3.5 h-3.5 text-secondary-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            <span>من ساعات إلى ثوانٍ</span>
+          </div>
+        </div>
+
+        <!-- 2: سرعة اتخاذ القرار -->
+        <div class="bg-gradient-to-br from-white to-secondary-50/40 border border-secondary-100 rounded-2xl p-6 hover:shadow-soft transition flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-secondary-500 text-white flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="font-extrabold text-primary-800 text-lg">سرعة اتخاذ القرار</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">
+            موافقات إلكترونية تُنجز خلال دقائق بدل أيام، مع تنبيهات فورية لأصحاب القرار وتصعيد تلقائي عند التأخر.
+          </p>
+          <div class="mt-4 pt-3 border-t border-secondary-100/50 flex items-center gap-1.5 text-[11px] text-secondary-700 font-bold">
+            <svg class="w-3.5 h-3.5 text-secondary-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <span>قرارات في دقائق</span>
+          </div>
+        </div>
+
+        <!-- 3: الاستحقاق المالي -->
+        <div class="bg-gradient-to-br from-white to-primary-50/40 border border-primary-100 rounded-2xl p-6 hover:shadow-soft transition flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-primary-800 text-white flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="font-extrabold text-primary-800 text-lg">حماية الاستحقاق المالي</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">
+            تنبيهات ذكية قبل انتهاء الضمان، وتتبع كامل لقيمة الأصول وعمرها الإنتاجي — بحيث لا تخسر استحقاقاً ولا تفوّت موعد صيانة.
+          </p>
+          <div class="mt-4 pt-3 border-t border-primary-100/50 flex items-center gap-1.5 text-[11px] text-primary-700 font-bold">
+            <svg class="w-3.5 h-3.5 text-secondary-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span>ضمان وعمر إنتاجي محسوب</span>
+          </div>
+        </div>
+
+        <!-- 4: تتبع الأعطال والمسؤول -->
+        <div class="bg-gradient-to-br from-white to-secondary-50/40 border border-secondary-100 rounded-2xl p-6 hover:shadow-soft transition flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-secondary-500 text-white flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+          </div>
+          <h3 class="font-extrabold text-primary-800 text-lg">تتبع الأعطال والمسؤولية</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">
+            عند تعطّل أي جهاز: تعرف فوراً متى دخل المنشأة، آخر مَن استعهده، وتاريخ كل بلاغ سابق عليه — بسجل لا يمكن العبث به.
+          </p>
+          <div class="mt-4 pt-3 border-t border-secondary-100/50 flex items-center gap-1.5 text-[11px] text-secondary-700 font-bold">
+            <svg class="w-3.5 h-3.5 text-secondary-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 4a4 4 0 100 8 4 4 0 000-8zM21 21l-4.35-4.35M7 14a4 4 0 110-8"/></svg>
+            <span>أجوبة فورية لأي تساؤل</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- شريط فوائد إضافي -->
+      <div class="mt-10 max-w-5xl mx-auto bg-gradient-to-r from-primary-50 via-white to-secondary-50 rounded-2xl p-6 sm:p-7 border border-primary-100">
+        <div class="grid sm:grid-cols-3 gap-6 text-center sm:text-start">
+          <div class="flex items-start gap-3 justify-center sm:justify-start">
+            <div class="shrink-0 w-10 h-10 rounded-lg bg-primary-800 text-white flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3"/></svg>
+            </div>
+            <div>
+              <div class="text-sm font-extrabold text-primary-800">توفير في الوقت</div>
+              <div class="text-xs text-slate-600 mt-0.5">دقائق بدل أيام</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 justify-center sm:justify-start">
+            <div class="shrink-0 w-10 h-10 rounded-lg bg-secondary-500 text-white flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+            </div>
+            <div>
+              <div class="text-sm font-extrabold text-primary-800">حماية من الفقد</div>
+              <div class="text-xs text-slate-600 mt-0.5">سجل لا يمكن العبث به</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 justify-center sm:justify-start">
+            <div class="shrink-0 w-10 h-10 rounded-lg bg-primary-800 text-white flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+            </div>
+            <div>
+              <div class="text-sm font-extrabold text-primary-800">قرارات مبنية على بيانات</div>
+              <div class="text-xs text-slate-600 mt-0.5">لوحات لحظية واضحة</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Foundations ============== -->
+  <section id="compliance" class="py-20 bg-gradient-to-b from-white to-primary-50/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-50 text-secondary-700 text-xs font-bold border border-secondary-100">الأساس المرجعي</span>
+        <h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-primary-800">
+          أساس مرجعي + مسؤولية شخصية واضحة
+        </h2>
+        <p class="mt-4 text-slate-600 leading-relaxed">
+          النظام مبني على معيار دولي معتمد لإدارة الأصول، ومدعوم بطبقة كاملة لإدارة المسؤولية الشخصية للعهدة بين الموظفين.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- بطاقة المعايير الدولية -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-100 shadow-soft">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-xl bg-secondary-500 text-white flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <div class="text-xs font-bold text-secondary-700 uppercase tracking-wide">المرجعية الدولية</div>
+              <h3 class="font-extrabold text-primary-800 text-lg leading-tight mt-0.5">أفضل الممارسات العالمية لإدارة الأصول</h3>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-slate-600 font-medium">منهجية معتمدة عالمياً — مكيّفة للواقع الصحي</p>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+            النظام مبني على الإطار المرجعي العالمي لإدارة الأصول، الذي يضمن التوثيق الكامل والتشغيل المنظّم وقابلية التدقيق.
+          </p>
+          <ul class="mt-4 space-y-2 text-sm text-slate-700">
+            <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary-500 mt-2 shrink-0"></span><span>سياسة وأهداف وأدوار واضحة</span></li>
+            <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary-500 mt-2 shrink-0"></span><span>تخطيط وإدارة موارد منظّمة</span></li>
+            <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary-500 mt-2 shrink-0"></span><span>تشغيل موثّق وقابل للتدقيق</span></li>
+            <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary-500 mt-2 shrink-0"></span><span>تقييم الأداء وتحسين مستمر</span></li>
+          </ul>
+          <p class="mt-5 text-sm font-bold text-primary-800">
+            <span class="brand-name">أصولك</span> يطبّق هذه المنهجية بشكل عملي وميسّر.
+          </p>
+          <a href="#standards" class="mt-4 inline-flex items-center gap-1 text-sm font-bold text-secondary-700 hover:text-secondary-800 transition">
+            تعرّف على ركائز المنهجية
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+          </a>
+        </div>
+
+        <!-- بطاقة المسؤولية الشخصية -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-100 shadow-soft">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-xl bg-primary-800 text-white flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+            </div>
+            <div>
+              <div class="text-xs font-bold text-secondary-700 uppercase tracking-wide">الجانب الشخصي</div>
+              <h3 class="font-extrabold text-primary-800 text-lg leading-tight mt-0.5">المسؤولية الشخصية للعهدة</h3>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-slate-600 font-medium">عهدة لكل موظف — مناقلات وإخلاء طرف إلكتروني</p>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+            كل أصل في النظام له مستعهد محدد بالاسم، وكل تحويل بين الموظفين يمر بسير عمل موافقات موثّق رقمياً.
+          </p>
+          <ul class="mt-4 space-y-2 text-sm text-slate-700">
+            <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary-500 mt-2 shrink-0"></span><span>بطاقة عهدة شخصية رقمية لكل موظف</span></li>
+            <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary-500 mt-2 shrink-0"></span><span>مناقلات داخلية بين الموظفين بموافقة الطرفين</span></li>
+            <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary-500 mt-2 shrink-0"></span><span>إخلاء طرف إلكتروني عند انتهاء الخدمة</span></li>
+            <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary-500 mt-2 shrink-0"></span><span>سجل كامل للمسؤولية لكل أصل</span></li>
+          </ul>
+          <p class="mt-5 text-sm font-bold text-primary-800">
+            لا غموض في المسؤولية، ولا خلافات على من بحوزته العهدة.
+          </p>
+          <a href="#accountability" class="mt-4 inline-flex items-center gap-1 text-sm font-bold text-secondary-700 hover:text-secondary-800 transition">
+            تعرّف على نظام المسؤولية الشخصية
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Features ============== -->
+  <section id="features" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-50 text-secondary-700 text-xs font-bold border border-secondary-100">المميزات الرئيسية</span>
+        <h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-primary-800">
+          كل ما تحتاجه لإدارة عهدك في مكان واحد
+        </h2>
+        <p class="mt-4 text-slate-600">
+          تم تطوير النظام بناءً على ممارسات فعلية في المنشآت الصحية، ويغطي السيناريوهات الواقعية التي يواجهها مديرو المستودعات والأقسام.
+        </p>
+      </div>
+
+      <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- 1: تصنيف شجري -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 hover:shadow-soft hover:border-secondary-200 transition flex flex-col">
+          <div class="w-10 h-10 rounded-lg bg-primary-50 text-primary-700 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>
+          </div>
+          <h3 class="font-extrabold text-primary-800">تصنيف شجري للعهد</h3>
+          <p class="text-sm text-slate-600 mt-2 flex-1">3 مستويات: فئة ← صنف ← نوع، قابلة للتخصيص حسب طبيعة منشأتك.</p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 text-[11px] text-slate-500">
+            <svg class="w-3.5 h-3.5 text-secondary-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span>هيكل قابل للتخصيص</span>
+          </div>
+        </div>
+
+        <!-- 2: عهد متعددة -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 hover:shadow-soft hover:border-secondary-200 transition flex flex-col">
+          <div class="w-10 h-10 rounded-lg bg-secondary-50 text-secondary-700 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 4h18v4H3zM3 11h18v9H3z"/></svg>
+          </div>
+          <h3 class="font-extrabold text-primary-800">عهد متعددة المستويات</h3>
+          <p class="text-sm text-slate-600 mt-2 flex-1">مستعهد أساسي + ثانوي + نظام نائب يتصرّف نيابة عن صاحب الصلاحية.</p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 text-[11px] text-slate-500">
+            <svg class="w-3.5 h-3.5 text-secondary-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span>مسؤولية شخصية موثّقة</span>
+          </div>
+        </div>
+
+        <!-- 3: موافقات إلكترونية / تصعيد -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 hover:shadow-soft hover:border-secondary-200 transition flex flex-col">
+          <div class="w-10 h-10 rounded-lg bg-primary-50 text-primary-700 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="font-extrabold text-primary-800">تصعيد تلقائي للطلبات</h3>
+          <p class="text-sm text-slate-600 mt-2 flex-1">الطلب المعلّق يُصعَّد تلقائياً للمسؤول الأعلى عند تأخر الموافقة، حسب سياسة منشأتك.</p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 text-[11px] text-slate-500">
+            <svg class="w-3.5 h-3.5 text-secondary-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span>سرعة في اعتماد القرار</span>
+          </div>
+        </div>
+
+        <!-- 4: باركود QR -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 hover:shadow-soft hover:border-secondary-200 transition flex flex-col">
+          <div class="w-10 h-10 rounded-lg bg-secondary-50 text-secondary-700 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5h6v6H3zM15 5h6v6h-6zM3 13h6v6H3zM15 13h6v6h-6z"/></svg>
+          </div>
+          <h3 class="font-extrabold text-primary-800">باركود و QR لكل أصل</h3>
+          <p class="text-sm text-slate-600 mt-2 flex-1">طباعة الملصقات ومسحها بكاميرا الجوال للتحقق السريع من العهدة.</p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 text-[11px] text-slate-500">
+            <svg class="w-3.5 h-3.5 text-secondary-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span>تتبع ميداني فوري</span>
+          </div>
+        </div>
+
+        <!-- 5: بلاغات ميدانية -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 hover:shadow-soft hover:border-secondary-200 transition flex flex-col">
+          <div class="w-10 h-10 rounded-lg bg-primary-50 text-primary-700 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.4-1.4A6 6 0 105 13a6 6 0 0010 4l-1-1"/></svg>
+          </div>
+          <h3 class="font-extrabold text-primary-800">بلاغات ميدانية</h3>
+          <p class="text-sm text-slate-600 mt-2 flex-1">أي موظف يقدر يرفع بلاغ تالف / موقع خاطئ / يحتاج صيانة بصور وتفاصيل.</p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 text-[11px] text-slate-500">
+            <svg class="w-3.5 h-3.5 text-secondary-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span>استجابة فورية من الميدان</span>
+          </div>
+        </div>
+
+        <!-- 6: إشعارات فورية -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 hover:shadow-soft hover:border-secondary-200 transition flex flex-col">
+          <div class="w-10 h-10 rounded-lg bg-secondary-50 text-secondary-700 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.4-1.4A2 2 0 0118 14V11a6 6 0 10-12 0v3a2 2 0 01-.6 1.4L4 17h5m6 0v1a3 3 0 11-6 0v-1"/></svg>
+          </div>
+          <h3 class="font-extrabold text-primary-800">إشعارات فورية</h3>
+          <p class="text-sm text-slate-600 mt-2 flex-1">إشعارات داخل النظام وعلى الجوال لكل طلب أو تنبيه ضمان أو موافقة مطلوبة.</p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 text-[11px] text-slate-500">
+            <svg class="w-3.5 h-3.5 text-secondary-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span>تواصل لحظي ومُحفّز للقرار</span>
+          </div>
+        </div>
+
+        <!-- 7: استيراد Excel -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 hover:shadow-soft hover:border-secondary-200 transition flex flex-col">
+          <div class="w-10 h-10 rounded-lg bg-primary-50 text-primary-700 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-6h13M9 11l-6 6 6 6"/></svg>
+          </div>
+          <h3 class="font-extrabold text-primary-800">استيراد جماعي من Excel</h3>
+          <p class="text-sm text-slate-600 mt-2 flex-1">رفع آلاف الأصول دفعة واحدة، مع التحقق من الأخطاء قبل الاعتماد.</p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 text-[11px] text-slate-500">
+            <svg class="w-3.5 h-3.5 text-secondary-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span>كفاءة عالية في الإدخال</span>
+          </div>
+        </div>
+
+        <!-- 8: إخلاء طرف -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 hover:shadow-soft hover:border-secondary-200 transition flex flex-col">
+          <div class="w-10 h-10 rounded-lg bg-secondary-50 text-secondary-700 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <h3 class="font-extrabold text-primary-800">شهادة إخلاء طرف</h3>
+          <p class="text-sm text-slate-600 mt-2 flex-1">توليد شهادة جاهزة للاعتماد عند انتهاء خدمة الموظف، تشمل كل عهده.</p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 text-[11px] text-slate-500">
+            <svg class="w-3.5 h-3.5 text-secondary-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span>إخلاء طرف موثّق إلكترونياً</span>
+          </div>
+        </div>
+
+        <!-- 9: تنبيهات الضمان -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 hover:shadow-soft hover:border-secondary-200 transition flex flex-col">
+          <div class="w-10 h-10 rounded-lg bg-primary-50 text-primary-700 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m0 0a2 2 0 002-2h-4a2 2 0 002 2zm6-6V8a6 6 0 10-12 0v1c0 5-2 6-2 6h16s-2-1-2-6z"/></svg>
+          </div>
+          <h3 class="font-extrabold text-primary-800">تنبيهات الضمان</h3>
+          <p class="text-sm text-slate-600 mt-2 flex-1">تنبيه آلي قبل انتهاء ضمان الأصل بفترة كافية لاتخاذ القرار المناسب.</p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 text-[11px] text-slate-500">
+            <svg class="w-3.5 h-3.5 text-secondary-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span>حماية الاستحقاق المالي</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Personal Accountability ============== -->
+  <section id="accountability" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-50 text-secondary-700 text-xs font-bold border border-secondary-100">المسؤولية الشخصية</span>
+        <h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-primary-800">
+          مَن بحوزته العهدة؟ <span class="brand-name">أصولك</span> يجاوب فوراً
+        </h2>
+        <p class="mt-4 text-slate-600">
+          كل أصل في النظام له مستعهد محدد بالاسم، وكل تحويل أو إخلاء طرف يمر بسير عمل موافقات موثّق رقمياً — لا غموض، لا خلافات، لا توقيعات ورقية ضائعة.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 max-w-6xl mx-auto">
+        <div class="bg-gradient-to-br from-white to-primary-50/40 border border-primary-100 rounded-2xl p-6">
+          <div class="w-12 h-12 rounded-xl bg-primary-800 text-white flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+          </div>
+          <div class="text-xs font-bold text-secondary-700 uppercase tracking-wide">١</div>
+          <h3 class="mt-1 font-extrabold text-primary-800 text-lg">بطاقة عهدة شخصية</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            لكل موظف بطاقة رقمية تعرض كل العهد المسجّلة باسمه — بتاريخ الاستلام والمسؤول الذي سلّمها.
+          </p>
+        </div>
+
+        <div class="bg-gradient-to-br from-white to-secondary-50/40 border border-secondary-100 rounded-2xl p-6">
+          <div class="w-12 h-12 rounded-xl bg-secondary-500 text-white flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+          </div>
+          <div class="text-xs font-bold text-secondary-700 uppercase tracking-wide">٢</div>
+          <h3 class="mt-1 font-extrabold text-primary-800 text-lg">مناقلات بين الموظفين</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            نقل العهدة من موظف لآخر بطلب رقمي — يحتاج موافقة المستلم الجديد ومدير المستودعات قبل التحويل.
+          </p>
+        </div>
+
+        <div class="bg-gradient-to-br from-white to-primary-50/40 border border-primary-100 rounded-2xl p-6">
+          <div class="w-12 h-12 rounded-xl bg-primary-800 text-white flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <div class="text-xs font-bold text-secondary-700 uppercase tracking-wide">٣</div>
+          <h3 class="mt-1 font-extrabold text-primary-800 text-lg">إخلاء طرف إلكتروني</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            عند انتهاء خدمة الموظف، يُولّد النظام شهادة إخلاء طرف رقمية بكل عهده — جاهزة للاعتماد بدون أوراق متفرقة.
+          </p>
+        </div>
+
+        <div class="bg-gradient-to-br from-white to-secondary-50/40 border border-secondary-100 rounded-2xl p-6">
+          <div class="w-12 h-12 rounded-xl bg-secondary-500 text-white flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+          </div>
+          <div class="text-xs font-bold text-secondary-700 uppercase tracking-wide">٤</div>
+          <h3 class="mt-1 font-extrabold text-primary-800 text-lg">سجل المسؤولية الكامل</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            لكل أصل سجل تاريخي يُظهر كل من حمل مسؤوليته — من الاستلام الأول إلى التكهين النهائي.
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-12 max-w-4xl mx-auto bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-100">
+        <h3 class="text-center font-extrabold text-primary-800 text-lg mb-6">كيف تتم مناقلة عهدة بين موظفين؟</h3>
+        <div class="grid sm:grid-cols-4 gap-4 text-center">
+          <div>
+            <div class="w-10 h-10 mx-auto rounded-full bg-primary-800 text-white flex items-center justify-center font-extrabold text-sm">١</div>
+            <p class="mt-2 text-xs text-slate-700 font-bold">الموظف الحالي يطلب النقل</p>
+          </div>
+          <div>
+            <div class="w-10 h-10 mx-auto rounded-full bg-primary-800 text-white flex items-center justify-center font-extrabold text-sm">٢</div>
+            <p class="mt-2 text-xs text-slate-700 font-bold">الموظف المستلم يقبل العهدة</p>
+          </div>
+          <div>
+            <div class="w-10 h-10 mx-auto rounded-full bg-primary-800 text-white flex items-center justify-center font-extrabold text-sm">٣</div>
+            <p class="mt-2 text-xs text-slate-700 font-bold">مدير المستودعات يعتمد</p>
+          </div>
+          <div>
+            <div class="w-10 h-10 mx-auto rounded-full bg-secondary-500 text-white flex items-center justify-center font-extrabold text-sm">✓</div>
+            <p class="mt-2 text-xs text-secondary-700 font-bold">العهدة تنتقل والسجل يُحدّث</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== How we help ============== -->
+  <section id="how" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-50 text-secondary-700 text-xs font-bold border border-secondary-100">كيف نساعد منشأتك</span>
+          <h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-primary-800">
+            من الفوضى الورقية إلى نظام رقمي يوفّر وقتك ويحمي أصولك
+          </h2>
+          <p class="mt-5 text-slate-600 leading-relaxed">
+            تواجه أغلب المنشآت الصحية تحديات يومية في تتبع العهد: ملفات Excel متفرقة، توقيعات ورقية،
+            عهد بدون مستعهد واضح، وأصول تختفي أو تنتقل بدون توثيق.
+            <strong class="text-primary-800 brand-name">أصولك</strong>
+            يحل كل هذا برقمنة كاملة.
+          </p>
+
+          <div class="mt-8 space-y-4">
+            <div class="flex gap-4">
+              <div class="shrink-0 w-10 h-10 rounded-xl bg-primary-800 text-white flex items-center justify-center font-extrabold">١</div>
+              <div>
+                <h4 class="font-bold text-primary-800">تقليل الأصول المفقودة وغير الموثّقة</h4>
+                <p class="text-sm text-slate-600 mt-1">سجل تاريخي لكل عملية على كل أصل — من ترميزه إلى تكهينه — بمسؤول مُعرَّف.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <div class="shrink-0 w-10 h-10 rounded-xl bg-primary-800 text-white flex items-center justify-center font-extrabold">٢</div>
+              <div>
+                <h4 class="font-bold text-primary-800">تسريع الإجراءات الإدارية</h4>
+                <p class="text-sm text-slate-600 mt-1">طلبات النقل والإسقاط تُعتمد إلكترونياً في دقائق بدل أيام.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <div class="shrink-0 w-10 h-10 rounded-xl bg-primary-800 text-white flex items-center justify-center font-extrabold">٣</div>
+              <div>
+                <h4 class="font-bold text-primary-800">جاهزية كاملة للجرد والمراجعة</h4>
+                <p class="text-sm text-slate-600 mt-1">تقارير لحظية بصيغ معتمدة (PDF / Excel) للجهات الرقابية والإدارية.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <div class="shrink-0 w-10 h-10 rounded-xl bg-primary-800 text-white flex items-center justify-center font-extrabold">٤</div>
+              <div>
+                <h4 class="font-bold text-primary-800">صلاحيات دقيقة لكل دور وظيفي</h4>
+                <p class="text-sm text-slate-600 mt-1">14 دور جاهز + إمكانية إنشاء مجموعات صلاحيات مخصصة لمنشأتك.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Roles -->
+        <div class="bg-gradient-to-br from-primary-50 to-secondary-50 border border-primary-100 rounded-3xl p-6">
+          <h3 class="font-extrabold text-primary-800 text-lg">14 دور وظيفي مدعوم</h3>
+          <p class="text-sm text-slate-600 mt-1">صلاحيات محددة بدقة لكل مستوى إداري وفني.</p>
+          <div class="mt-5 grid grid-cols-2 gap-2">
+            <div class="px-3 py-2 rounded-lg bg-white border border-slate-100 text-sm text-slate-700">مدير المنشأة</div>
+            <div class="px-3 py-2 rounded-lg bg-white border border-slate-100 text-sm text-slate-700">نائب مدير المنشأة</div>
+            <div class="px-3 py-2 rounded-lg bg-white border border-slate-100 text-sm text-slate-700">مدير المستودعات</div>
+            <div class="px-3 py-2 rounded-lg bg-white border border-slate-100 text-sm text-slate-700">نائب مدير المستودعات</div>
+            <div class="px-3 py-2 rounded-lg bg-white border border-slate-100 text-sm text-slate-700">موظف مستودعات</div>
+            <div class="px-3 py-2 rounded-lg bg-white border border-slate-100 text-sm text-slate-700">رئيس القسم</div>
+            <div class="px-3 py-2 rounded-lg bg-white border border-slate-100 text-sm text-slate-700">نائب رئيس القسم</div>
+            <div class="px-3 py-2 rounded-lg bg-white border border-slate-100 text-sm text-slate-700">موظف قسم</div>
+            <div class="px-3 py-2 rounded-lg bg-white border border-slate-100 text-sm text-slate-700">المُكوِّد</div>
+            <div class="px-3 py-2 rounded-lg bg-white border border-slate-100 text-sm text-slate-700">مدير المشتريات</div>
+            <div class="px-3 py-2 rounded-lg bg-white border border-slate-100 text-sm text-slate-700">المالية</div>
+            <div class="px-3 py-2 rounded-lg bg-white border border-slate-100 text-sm text-slate-700">مسؤول النظام</div>
+            <div class="px-3 py-2 rounded-lg bg-white border border-slate-100 text-sm text-slate-700">مدير الصيانة</div>
+            <div class="px-3 py-2 rounded-lg bg-white border border-slate-100 text-sm text-slate-700">مستخدم عادي</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Standards / المعايير الدولية ============== -->
+  <section id="standards" class="py-20 bg-gradient-to-br from-primary-900 via-primary-800 to-primary-900 text-white relative overflow-hidden">
+    <div class="absolute -top-32 -end-32 w-96 h-96 bg-secondary-500/15 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-32 -start-32 w-96 h-96 bg-secondary-500/10 rounded-full blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="max-w-3xl mb-12">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-500/20 text-secondary-300 text-xs font-bold border border-secondary-500/30">المرجعية الدولية</span>
+        <h2 class="mt-4 text-3xl sm:text-4xl font-extrabold">
+          مبني على ركائز إدارة الأصول العالمية
+        </h2>
+        <p class="mt-4 text-primary-100 leading-relaxed text-lg">
+          إدارة الأصول الحديثة لها إطار مرجعي عالمي معروف، يقوم على سبع ركائز: من فهم المنظمة وقيادتها، مروراً بالتخطيط والدعم والتشغيل، وصولاً إلى تقييم الأداء والتحسين المستمر.
+        </p>
+        <p class="mt-3 text-primary-200 leading-relaxed">
+          <span class="brand-name font-bold text-white">أصولك</span> يطبّق هذه الركائز عملياً — كل عملية موثّقة، كل قرار مُسجَّل، وكل تقرير جاهز للتدقيق.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- 1: فهم المنظمة -->
+        <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition">
+          <div class="flex items-center gap-3 pb-3 border-b border-white/10">
+            <span class="text-secondary-300 font-extrabold text-2xl">1</span>
+            <h3 class="font-extrabold text-white">فهم المنظمة</h3>
+          </div>
+          <p class="mt-3 text-xs text-secondary-200 font-bold uppercase tracking-wide">المتطلب</p>
+          <p class="mt-1 text-sm text-primary-100 leading-relaxed">تحديد نطاق نظام إدارة الأصول وأصحاب المصلحة.</p>
+          <p class="mt-3 text-xs text-secondary-200 font-bold uppercase tracking-wide">أصولك</p>
+          <p class="mt-1 text-sm text-white leading-relaxed">هيكل المنشأة، الأقسام، الأدوار — كلها مُعرَّفة وموثّقة في النظام.</p>
+        </div>
+
+        <!-- 2: القيادة -->
+        <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition">
+          <div class="flex items-center gap-3 pb-3 border-b border-white/10">
+            <span class="text-secondary-300 font-extrabold text-2xl">2</span>
+            <h3 class="font-extrabold text-white">القيادة</h3>
+          </div>
+          <p class="mt-3 text-xs text-secondary-200 font-bold uppercase tracking-wide">المتطلب</p>
+          <p class="mt-1 text-sm text-primary-100 leading-relaxed">سياسة إدارة الأصول والأهداف والمسؤوليات.</p>
+          <p class="mt-3 text-xs text-secondary-200 font-bold uppercase tracking-wide">أصولك</p>
+          <p class="mt-1 text-sm text-white leading-relaxed">14 دور وظيفي بصلاحيات محددة دقيقاً — لا غموض في المسؤولية.</p>
+        </div>
+
+        <!-- 3: التخطيط -->
+        <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition">
+          <div class="flex items-center gap-3 pb-3 border-b border-white/10">
+            <span class="text-secondary-300 font-extrabold text-2xl">3</span>
+            <h3 class="font-extrabold text-white">التخطيط</h3>
+          </div>
+          <p class="mt-3 text-xs text-secondary-200 font-bold uppercase tracking-wide">المتطلب</p>
+          <p class="mt-1 text-sm text-primary-100 leading-relaxed">خطة إدارة الأصول وتقييم المخاطر.</p>
+          <p class="mt-3 text-xs text-secondary-200 font-bold uppercase tracking-wide">أصولك</p>
+          <p class="mt-1 text-sm text-white leading-relaxed">تنبيهات الضمان، تتبع الحالة التقنية، وتحذيرات الأصول المعرّضة للفقد.</p>
+        </div>
+
+        <!-- 4: الدعم -->
+        <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition">
+          <div class="flex items-center gap-3 pb-3 border-b border-white/10">
+            <span class="text-secondary-300 font-extrabold text-2xl">4</span>
+            <h3 class="font-extrabold text-white">الدعم</h3>
+          </div>
+          <p class="mt-3 text-xs text-secondary-200 font-bold uppercase tracking-wide">المتطلب</p>
+          <p class="mt-1 text-sm text-primary-100 leading-relaxed">الموارد، الكفاءة، الوعي، التواصل، التوثيق.</p>
+          <p class="mt-3 text-xs text-secondary-200 font-bold uppercase tracking-wide">أصولك</p>
+          <p class="mt-1 text-sm text-white leading-relaxed">سجل كامل لكل عملية، مع موظف مُعرَّف لكل إجراء.</p>
+        </div>
+
+        <!-- 5: التشغيل -->
+        <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition">
+          <div class="flex items-center gap-3 pb-3 border-b border-white/10">
+            <span class="text-secondary-300 font-extrabold text-2xl">5</span>
+            <h3 class="font-extrabold text-white">التشغيل</h3>
+          </div>
+          <p class="mt-3 text-xs text-secondary-200 font-bold uppercase tracking-wide">المتطلب</p>
+          <p class="mt-1 text-sm text-primary-100 leading-relaxed">تنفيذ خطة إدارة الأصول وضبط التغييرات.</p>
+          <p class="mt-3 text-xs text-secondary-200 font-bold uppercase tracking-wide">أصولك</p>
+          <p class="mt-1 text-sm text-white leading-relaxed">سير عمل الاستلام، النقل، الصيانة، الاستبعاد — كلها إلكترونية وموثّقة.</p>
+        </div>
+
+        <!-- 6: تقييم الأداء -->
+        <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition">
+          <div class="flex items-center gap-3 pb-3 border-b border-white/10">
+            <span class="text-secondary-300 font-extrabold text-2xl">6</span>
+            <h3 class="font-extrabold text-white">تقييم الأداء</h3>
+          </div>
+          <p class="mt-3 text-xs text-secondary-200 font-bold uppercase tracking-wide">المتطلب</p>
+          <p class="mt-1 text-sm text-primary-100 leading-relaxed">مراقبة وقياس وتحليل وتقييم نظام إدارة الأصول.</p>
+          <p class="mt-3 text-xs text-secondary-200 font-bold uppercase tracking-wide">أصولك</p>
+          <p class="mt-1 text-sm text-white leading-relaxed">لوحة تحكم لحظية + تقارير PDF/Excel جاهزة للتدقيق الداخلي والخارجي.</p>
+        </div>
+
+        <!-- 7: التحسين المستمر -->
+        <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition lg:col-span-2">
+          <div class="flex items-center gap-3 pb-3 border-b border-white/10">
+            <span class="text-secondary-300 font-extrabold text-2xl">7</span>
+            <h3 class="font-extrabold text-white">التحسين المستمر</h3>
+          </div>
+          <p class="mt-3 text-xs text-secondary-200 font-bold uppercase tracking-wide">المتطلب</p>
+          <p class="mt-1 text-sm text-primary-100 leading-relaxed">معالجة عدم المطابقة والتحسين المستمر.</p>
+          <p class="mt-3 text-xs text-secondary-200 font-bold uppercase tracking-wide">أصولك</p>
+          <p class="mt-1 text-sm text-white leading-relaxed">بلاغات ميدانية + تتبع المشكلات + سجل التغييرات — أدلة التحسين جاهزة.</p>
+        </div>
+
+        <!-- CTA -->
+        <div class="bg-secondary-500 rounded-2xl p-6 flex flex-col justify-center">
+          <h3 class="font-extrabold text-white text-lg leading-tight">
+            ابدأ بإدارة أصولك بطريقة احترافية
+          </h3>
+          <p class="mt-2 text-sm text-white/90 leading-relaxed">
+            اطلب عرضاً تجريبياً وشاهد كيف يبني <span class="brand-name font-bold">أصولك</span> منظومة كاملة لإدارة عهد منشأتك.
+          </p>
+          <a href="#contact" class="mt-4 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-white text-secondary-700 font-extrabold text-sm hover:bg-primary-50 transition">
+            احجز عرضاً
+            <svg class="w-4 h-4 rtl-flip" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Lifecycle ============== -->
+  <section id="lifecycle" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-50 text-secondary-700 text-xs font-bold border border-secondary-100">دورة حياة الأصل</span>
+        <h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-primary-800">
+          نتتبّع الأصل من اللحظة الأولى حتى التكهين
+        </h2>
+        <p class="mt-4 text-slate-600">
+          كل مرحلة في حياة الأصل موثّقة، بمسؤول معروف، وموافقات إلكترونية، وسجل لا يمكن العبث فيه.
+        </p>
+      </div>
+
+      <div class="mt-12 grid md:grid-cols-5 gap-4">
+        <div class="bg-white rounded-2xl p-5 border border-slate-100 text-center flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-primary-100 text-primary-700 mx-auto flex items-center justify-center font-extrabold text-lg">١</div>
+          <h4 class="mt-3 font-extrabold text-primary-800">قيد الاستلام</h4>
+          <p class="text-xs text-slate-600 mt-2 flex-1">يصل الأصل ويُرمّز ويُسجّل في النظام.</p>
+          <div class="mt-3 pt-2 text-[10px] text-slate-400 font-medium border-t border-slate-100">ترميز وتسجيل أولي</div>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border border-slate-100 text-center flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-primary-100 text-primary-700 mx-auto flex items-center justify-center font-extrabold text-lg">٢</div>
+          <h4 class="mt-3 font-extrabold text-primary-800">في المستودع</h4>
+          <p class="text-xs text-slate-600 mt-2 flex-1">جاهز للتعيين، بدون مستعهد بعد.</p>
+          <div class="mt-3 pt-2 text-[10px] text-slate-400 font-medium border-t border-slate-100">جاهز للتعيين والجرد</div>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border-2 border-secondary-300 ring-4 ring-secondary-100 text-center flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-secondary-500 text-white mx-auto flex items-center justify-center font-extrabold text-lg">٣</div>
+          <h4 class="mt-3 font-extrabold text-primary-800">نشطة</h4>
+          <p class="text-xs text-slate-600 mt-2 flex-1">معيّنة لمستعهد، قيد الاستخدام الفعلي.</p>
+          <div class="mt-3 pt-2 text-[10px] text-secondary-700 font-medium border-t border-secondary-100">بطاقة عهدة شخصية موثّقة</div>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border border-slate-100 text-center flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 mx-auto flex items-center justify-center font-extrabold text-lg">٤</div>
+          <h4 class="mt-3 font-extrabold text-primary-800">مُسقطة</h4>
+          <p class="text-xs text-slate-600 mt-2 flex-1">انتهت الحاجة أو تالفة، تنتظر التكهين.</p>
+          <div class="mt-3 pt-2 text-[10px] text-slate-400 font-medium border-t border-slate-100">بانتظار قرار التكهين</div>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border border-slate-100 text-center flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-slate-200 text-slate-700 mx-auto flex items-center justify-center font-extrabold text-lg">٥</div>
+          <h4 class="mt-3 font-extrabold text-primary-800">مُكَهَّنة</h4>
+          <p class="text-xs text-slate-600 mt-2 flex-1">تُؤرشَف مع الإبقاء على سجلها التاريخي كاملاً.</p>
+          <div class="mt-3 pt-2 text-[10px] text-slate-400 font-medium border-t border-slate-100">توثيق الاستبعاد النهائي</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Stats ============== -->
+  <section class="py-16 bg-primary-800 text-white relative overflow-hidden">
+    <div class="absolute -top-20 -end-20 w-64 h-64 bg-secondary-500/20 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-20 -start-20 w-64 h-64 bg-secondary-500/10 rounded-full blur-3xl"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div>
+          <div class="text-4xl sm:text-5xl font-extrabold text-secondary-300">14</div>
+          <div class="mt-2 text-primary-100 text-sm">دور وظيفي</div>
+        </div>
+        <div>
+          <div class="text-4xl sm:text-5xl font-extrabold text-secondary-300">5</div>
+          <div class="mt-2 text-primary-100 text-sm">مراحل دورة حياة</div>
+        </div>
+        <div>
+          <div class="text-4xl sm:text-5xl font-extrabold text-secondary-300">8</div>
+          <div class="mt-2 text-primary-100 text-sm">أنواع طلبات إلكترونية</div>
+        </div>
+        <div>
+          <div class="text-4xl sm:text-5xl font-extrabold text-secondary-300">١٠٠٪</div>
+          <div class="mt-2 text-primary-100 text-sm">واجهة عربية</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Social Proof ============== -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-50 text-secondary-700 text-xs font-bold border border-secondary-100">المرجعيات التنظيمية</span>
+        <h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-primary-800">
+          ثقة مبنية على معايير، لا وعود
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-gradient-to-br from-secondary-500 to-secondary-700 rounded-2xl p-7 text-center text-white shadow-soft">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-white/20 flex items-center justify-center mb-4">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="font-extrabold text-white text-lg">ركائز عالمية لإدارة الأصول</h3>
+          <p class="text-sm text-white/90 mt-2 leading-relaxed">
+            <strong>منهجية معتمدة دولياً</strong><br/>
+            <span class="brand-name">أصولك</span> يطبّق ركائز إدارة الأصول الحديثة عملياً
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-7 border border-slate-100 hover:border-secondary-200 hover:shadow-soft transition text-center">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-primary-100 text-primary-700 flex items-center justify-center mb-4">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+          </div>
+          <h3 class="font-extrabold text-primary-800 text-lg">المسؤولية الشخصية</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            <strong class="text-primary-800">عهدة موثّقة لكل موظف</strong><br/>
+            مع مناقلات وإخلاء طرف إلكتروني
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-7 border border-slate-100 hover:border-secondary-200 hover:shadow-soft transition text-center">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-primary-100 text-primary-700 flex items-center justify-center mb-4">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <h3 class="font-extrabold text-primary-800 text-lg">تقارير قابلة للتدقيق</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            <strong class="text-primary-800">PDF و Excel معتمدة</strong><br/>
+            جاهزة للجرد والمراجعة الإدارية
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FAQ ============== -->
+  <section id="faq" class="py-20 bg-slate-50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-50 text-secondary-700 text-xs font-bold border border-secondary-100">الأسئلة الشائعة</span>
+        <h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-primary-800">
+          أسئلة يطرحها مديرو المنشآت
+        </h2>
+      </div>
+
+      <div class="space-y-3">
+        <details class="group bg-white rounded-2xl border border-slate-100 hover:border-secondary-200 transition overflow-hidden">
+          <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+            <h3 class="font-extrabold text-primary-800 text-base sm:text-lg pe-4">
+              كيف يدير النظام نقل العهدة بين الموظفين؟
+            </h3>
+            <svg class="w-5 h-5 text-secondary-500 shrink-0 transition group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-6 pb-6 text-sm text-slate-700 leading-relaxed border-t border-slate-100 pt-4">
+            <span class="brand-name font-bold text-primary-800">أصولك</span> يدير المناقلة عبر سير عمل من ثلاث خطوات: الموظف الحالي يطلب نقل العهدة، الموظف المستلم يقبل الاستلام، ومدير المستودعات يعتمد التحويل. عند اكتمال الخطوات يُحدَّث السجل التاريخي للأصل تلقائياً، وتظهر العهدة في بطاقة الموظف الجديد. كل التحويل موثّق رقمياً بدون توقيعات ورقية.
+          </div>
+        </details>
+
+        <details class="group bg-white rounded-2xl border border-slate-100 hover:border-secondary-200 transition overflow-hidden">
+          <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+            <h3 class="font-extrabold text-primary-800 text-base sm:text-lg pe-4">
+              ما الذي يحدث عند انتهاء خدمة موظف لديه عهد؟
+            </h3>
+            <svg class="w-5 h-5 text-secondary-500 shrink-0 transition group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-6 pb-6 text-sm text-slate-700 leading-relaxed border-t border-slate-100 pt-4">
+            النظام يولّد <strong class="text-primary-800">شهادة إخلاء طرف إلكترونية</strong> تشمل كل العهد المسجلة باسم الموظف. الموظف يقدر يسلّمها لزميله أو يرجعها للمستودع — والشهادة لا تُعتمد إلا بعد إغلاق كل العهد. النتيجة: مستند رسمي جاهز بدون أي توقيعات ورقية ضائعة.
+          </div>
+        </details>
+
+        <details class="group bg-white rounded-2xl border border-slate-100 hover:border-secondary-200 transition overflow-hidden">
+          <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+            <h3 class="font-extrabold text-primary-800 text-base sm:text-lg pe-4">
+              هل النظام مبني على معايير عالمية؟
+            </h3>
+            <svg class="w-5 h-5 text-secondary-500 shrink-0 transition group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-6 pb-6 text-sm text-slate-700 leading-relaxed border-t border-slate-100 pt-4">
+            نعم — <span class="brand-name font-bold text-primary-800">أصولك</span> مبني على ركائز إدارة الأصول الحديثة المعتمدة دولياً: سياسة وأهداف وأدوار واضحة، تخطيط منظّم، تشغيل موثّق، تقييم أداء، وتحسين مستمر. كل عملية موثّقة، كل قرار مُسجَّل، وكل تقرير قابل للتدقيق.
+          </div>
+        </details>
+
+        <details class="group bg-white rounded-2xl border border-slate-100 hover:border-secondary-200 transition overflow-hidden">
+          <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+            <h3 class="font-extrabold text-primary-800 text-base sm:text-lg pe-4">
+              كم تستغرق عملية تجهيز النظام لمنشأتنا؟
+            </h3>
+            <svg class="w-5 h-5 text-secondary-500 shrink-0 transition group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-6 pb-6 text-sm text-slate-700 leading-relaxed border-t border-slate-100 pt-4">
+            النظام جاهز للنشر مباشرة. الإعداد الأساسي (هيكل المنشأة، المباني، الأقسام، المستخدمين، وتصنيفات الأصول) يُنجز عادة خلال أيام معدودة، ويمكن استيراد الأصول الموجودة جماعياً عبر Excel.
+          </div>
+        </details>
+
+        <details class="group bg-white rounded-2xl border border-slate-100 hover:border-secondary-200 transition overflow-hidden">
+          <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+            <h3 class="font-extrabold text-primary-800 text-base sm:text-lg pe-4">
+              هل يمكن نشر النظام داخل بنيتنا التحتية (On-Premise)؟
+            </h3>
+            <svg class="w-5 h-5 text-secondary-500 shrink-0 transition group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-6 pb-6 text-sm text-slate-700 leading-relaxed border-t border-slate-100 pt-4">
+            نعم — يدعم النظام النشر داخل بنيتك التحتية الخاصة (On-Premise) أو سحابياً، حسب سياسات منشأتك ومتطلبات أمان البيانات.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Contact / CTA ============== -->
+  <section id="contact" class="py-20 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-gradient-to-br from-primary-800 to-primary-900 rounded-3xl p-8 sm:p-12 text-white relative overflow-hidden">
+        <div class="absolute -top-20 -end-20 w-64 h-64 bg-secondary-500/30 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-20 -start-20 w-64 h-64 bg-secondary-500/20 rounded-full blur-3xl"></div>
+
+        <div class="relative grid lg:grid-cols-2 gap-10 items-center">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight">
+              جاهزون لتجربة
+              <span class="whitespace-nowrap brand-name">أصولك</span>
+              في منشأتك؟
+            </h2>
+            <p class="mt-4 text-primary-100 leading-relaxed">
+              تواصل معنا لجدولة عرض تجريبي مباشر، نشرح لك النظام بالتفصيل ونجاوب على كل أسئلتك.
+            </p>
+
+            <div class="mt-8 flex items-center gap-3 text-primary-100">
+              <span class="w-9 h-9 rounded-lg bg-white/15 flex items-center justify-center">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </span>
+              <span class="text-sm">نتواصل معك خلال 24 ساعة من تعبئة النموذج</span>
+            </div>
+          </div>
+
+          <form id="contactForm"
+                action="https://formsubmit.co/thanithaninn@gmail.com"
+                method="POST"
+                class="bg-white rounded-2xl p-6 text-slate-800 space-y-4">
+            <input type="hidden" name="_subject" value="طلب عرض تجريبي - أصولك" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_next" id="formNext" value="" />
+
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1">الاسم</label>
+              <input required name="name" type="text" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:border-secondary-500 focus:ring-2 focus:ring-secondary-200 outline-none transition" placeholder="اسمك الكامل" />
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1">المنشأة</label>
+              <input required name="organization" type="text" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:border-secondary-500 focus:ring-2 focus:ring-secondary-200 outline-none transition" placeholder="اسم المستشفى أو المركز" />
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1">البريد الإلكتروني</label>
+              <input required name="email" type="email" dir="ltr" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:border-secondary-500 focus:ring-2 focus:ring-secondary-200 outline-none transition" placeholder="email@example.com" />
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1">رسالتك</label>
+              <textarea name="message" rows="3" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:border-secondary-500 focus:ring-2 focus:ring-secondary-200 outline-none transition resize-none" placeholder="عرّفنا أكثر باحتياجك..."></textarea>
+            </div>
+            <button type="submit" class="w-full px-6 py-3 rounded-lg bg-primary-800 hover:bg-primary-900 text-white font-extrabold transition">
+              إرسال الطلب
+            </button>
+            <p id="formStatus" class="text-sm text-center hidden"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Footer ============== -->
+  <footer class="bg-primary-900 text-primary-100/80 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8">
+        <div>
+          <div class="leading-none">
+            <div class="text-2xl font-extrabold text-white brand-name">
+              أصولك
+            </div>
+            <div class="text-[11px] mt-1" dir="ltr">
+              osol<span class="text-secondary-400 font-bold">k</span>
+            </div>
+          </div>
+          <p class="mt-4 text-sm leading-relaxed">
+            منصة عربية متكاملة لإدارة الأصول الثابتة في المنشآت الصحية، مصممة بعناية لتلبي
+            احتياجات المستشفيات والمراكز الصحية.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white mb-3">روابط سريعة</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#about" class="hover:text-white transition">عن النظام</a></li>
+            <li><a href="#features" class="hover:text-white transition">المميزات</a></li>
+            <li><a href="#how" class="hover:text-white transition">كيف نساعدك</a></li>
+            <li><a href="#lifecycle" class="hover:text-white transition">دورة الأصل</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white mb-3">للتواصل</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#contact" class="hover:text-white transition">طلب عرض تجريبي</a></li>
+            <li><a href="#features" class="hover:text-white transition">استعراض المميزات</a></li>
+            <li><a href="#faq" class="hover:text-white transition">الأسئلة الشائعة</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- شارات المعايير -->
+      <div class="mt-10 pt-8 border-t border-primary-700/50">
+        <div class="text-xs font-bold text-white mb-4">
+          <span class="brand-name">أصولك</span> مبني على:
+        </div>
+        <div class="grid sm:grid-cols-3 gap-3">
+          <div class="flex items-start gap-2.5 p-3 rounded-lg bg-primary-800/40 border border-primary-700/30">
+            <svg class="w-5 h-5 text-secondary-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <div class="text-xs text-primary-100/90 leading-snug">أفضل الممارسات الدولية لإدارة الأصول</div>
+          </div>
+          <div class="flex items-start gap-2.5 p-3 rounded-lg bg-primary-800/40 border border-primary-700/30">
+            <svg class="w-5 h-5 text-secondary-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+            <div class="text-xs text-primary-100/90 leading-snug">منظومة المسؤولية الشخصية للعهدة</div>
+          </div>
+          <div class="flex items-start gap-2.5 p-3 rounded-lg bg-primary-800/40 border border-primary-700/30">
+            <svg class="w-5 h-5 text-secondary-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            <div class="text-xs text-primary-100/90 leading-snug">معايير التوثيق والتدقيق الإداري</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-primary-700/50 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+        <div>© 2026 <span class="brand-name">أصولك</span> — جميع الحقوق محفوظة.</div>
+        <div>صُنع بعناية للمنشآت الصحية</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=6"></script>
+</body>
+</html>
