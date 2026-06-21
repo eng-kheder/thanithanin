@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Container from "./Container";
-import { shared, PRODUCT_ROUTES, OSOLK_LANDING_URL } from "@/content/shared";
+import { shared, PRODUCT_ROUTES } from "@/content/shared";
 import type { Locale } from "@/lib/i18n";
 
 type Props = { locale: Locale };
@@ -36,9 +36,6 @@ export default function Footer({ locale }: Props) {
             </FooterLink>
             <FooterLink href={`${home}/${PRODUCT_ROUTES.enterprise}`}>
               {t.productMenu.enterprise}
-            </FooterLink>
-            <FooterLink href={OSOLK_LANDING_URL} external>
-              {t.productMenu.osolk}
             </FooterLink>
           </FooterCol>
 

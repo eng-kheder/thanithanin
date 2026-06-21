@@ -2,7 +2,6 @@ import {
   Pill,
   ShoppingBasket,
   Building2,
-  Package2,
   Compass,
   ShieldCheck,
   Layers,
@@ -10,7 +9,7 @@ import {
   Cpu,
   HeartHandshake,
 } from "lucide-react";
-import { PRODUCT_ROUTES, OSOLK_LANDING_URL } from "./shared";
+import { PRODUCT_ROUTES } from "./shared";
 import type { Locale } from "@/lib/i18n";
 
 /**
@@ -111,15 +110,6 @@ const HOME = {
           nameEn: "Thani Thanin Enterprise",
           target: "للشركات الكبيرة والمنشآت الخدمية",
           body: "نظام ERP متعدّد الشركات والفروع، يدير المحاسبة، الموارد البشرية، الأصول، وسير العمل لمنشآت بحجم تشغيلي كبير وتعقيد إداري عالٍ.",
-          available: true,
-        },
-        {
-          icon: Package2,
-          slug: OSOLK_LANDING_URL,
-          nameAr: "أصولك",
-          nameEn: "Osolk",
-          target: "لإدارة الأصول والعهد الطبية",
-          body: "حل متخصّص لإدارة الأصول والعهد الطبية للمنشآت الصحية والمستشفيات. يتابع دورة حياة الأصل من الاستلام حتى الاستبعاد بدقّة وتوثيق كامل.",
           available: true,
         },
       ],
@@ -223,15 +213,6 @@ const HOME = {
           nameEn: "Thani Thanin Enterprise",
           target: "For large companies & service enterprises",
           body: "A multi-company, multi-branch ERP for accounting, HR, fixed assets, and workflow — built for organisations with high operational scale and administrative complexity.",
-          available: true,
-        },
-        {
-          icon: Package2,
-          slug: OSOLK_LANDING_URL,
-          nameAr: "أصولك",
-          nameEn: "Osolk",
-          target: "Medical assets & custody management",
-          body: "A specialised solution for medical assets and equipment custody in healthcare facilities. Tracks the full asset lifecycle — from receipt to retirement — with complete documentation.",
           available: true,
         },
       ],
