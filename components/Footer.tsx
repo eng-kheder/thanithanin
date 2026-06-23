@@ -37,6 +37,9 @@ export default function Footer({ locale }: Props) {
             <FooterLink href={`${home}/${PRODUCT_ROUTES.enterprise}`}>
               {t.productMenu.enterprise}
             </FooterLink>
+            <FooterLink href={`${home}/${PRODUCT_ROUTES.telecom}`}>
+              {t.productMenu.telecom}
+            </FooterLink>
           </FooterCol>
 
           <FooterCol title={t.footer.companyTitle}>

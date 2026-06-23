@@ -24,11 +24,12 @@ import {
   TrendingUp,
   Banknote,
   CheckSquare,
+  Wrench,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import type { Locale } from "@/lib/i18n";
 
-export type HeroVariant = "home" | "pharma" | "market" | "enterprise";
+export type HeroVariant = "home" | "pharma" | "market" | "enterprise" | "telecom";
 
 type Props = {
   locale: Locale;
@@ -625,6 +626,70 @@ const TEXT: Record<
           },
         },
       },
+      telecom: {
+        kpis: [
+          {
+            icon: Wrench,
+            tone: "rose",
+            label: "أجهزة في الورشة",
+            value: "8",
+            hint: "٣ متجاوزة الوقت",
+          },
+          {
+            icon: Package,
+            tone: "amber",
+            label: "بانتظار الاستلام",
+            value: "5",
+            hint: "أقدمها ١٢ يوم",
+          },
+          {
+            icon: TrendingUp,
+            tone: "violet",
+            label: "هامش الصيانة",
+            value: "+18.4%",
+          },
+          {
+            icon: ShoppingBag,
+            tone: "emerald",
+            label: "مبيعات اليوم",
+            value: "1,420",
+          },
+        ],
+        alerts: {
+          primary: {
+            title: "أجهزة في الورشة",
+            tone: "rose",
+            rows: [
+              {
+                name: "iPhone 13 Pro — تغيير شاشة",
+                meta: "الفني: أحمد • ٢ يوم",
+                value: "قيد التركيب",
+              },
+              {
+                name: "Samsung S22 — تغيير بطارية",
+                meta: "الفني: محمد • ١ يوم",
+                value: "بانتظار قطعة",
+              },
+            ],
+          },
+          secondary: {
+            title: "أجهزة بانتظار الاستلام",
+            tone: "amber",
+            rows: [
+              {
+                name: "iPhone 12 — تم الإصلاح",
+                meta: "العميل #224 • ٥ أيام",
+                value: "بانتظار",
+              },
+              {
+                name: "Redmi Note 11 — تم الإصلاح",
+                meta: "العميل #309 • ١٢ يوم",
+                value: "متأخّر",
+              },
+            ],
+          },
+        },
+      },
       enterprise: {
         kpis: [
           {
@@ -830,6 +895,70 @@ const TEXT: Record<
                 name: "Magnetic car mount (black)",
                 meta: "98 units this week",
                 value: "↑ 18%",
+              },
+            ],
+          },
+        },
+      },
+      telecom: {
+        kpis: [
+          {
+            icon: Wrench,
+            tone: "rose",
+            label: "Devices in workshop",
+            value: "8",
+            hint: "3 over SLA",
+          },
+          {
+            icon: Package,
+            tone: "amber",
+            label: "Pending pickup",
+            value: "5",
+            hint: "Oldest 12 days",
+          },
+          {
+            icon: TrendingUp,
+            tone: "violet",
+            label: "Repair margin",
+            value: "+18.4%",
+          },
+          {
+            icon: ShoppingBag,
+            tone: "emerald",
+            label: "Today's sales",
+            value: "1,420",
+          },
+        ],
+        alerts: {
+          primary: {
+            title: "Devices in workshop",
+            tone: "rose",
+            rows: [
+              {
+                name: "iPhone 13 Pro — screen swap",
+                meta: "Technician: Ahmad • 2 days",
+                value: "Fitting",
+              },
+              {
+                name: "Samsung S22 — battery swap",
+                meta: "Technician: Mohammed • 1 day",
+                value: "Awaiting part",
+              },
+            ],
+          },
+          secondary: {
+            title: "Devices pending pickup",
+            tone: "amber",
+            rows: [
+              {
+                name: "iPhone 12 — repaired",
+                meta: "Customer #224 • 5 days",
+                value: "Pending",
+              },
+              {
+                name: "Redmi Note 11 — repaired",
+                meta: "Customer #309 • 12 days",
+                value: "Overdue",
               },
             ],
           },

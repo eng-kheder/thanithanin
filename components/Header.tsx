@@ -32,6 +32,11 @@ export default function Header({ locale }: Props) {
       href: `/${locale}/${PRODUCT_ROUTES.enterprise}`,
       external: false,
     },
+    {
+      label: t.productMenu.telecom,
+      href: `/${locale}/${PRODUCT_ROUTES.telecom}`,
+      external: false,
+    },
   ];
 
   /**

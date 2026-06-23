@@ -1,6 +1,6 @@
 # thani-thanin-site
 
-موقع شركة ثاني اثنين الأم — يعرض الشركة، رؤيتها، ومنتجاتها (ثاني فارما، ثاني ماركت، ثاني اثنين انتربرايز)، مع صفحات هبوط مستقلّة لأبرز المنتجات.
+موقع شركة ثاني اثنين الأم — يعرض الشركة، رؤيتها، ومنتجاتها (ثاني فارما، ثاني ماركت، ثاني اثنين انتربرايز، ثاني اثنين اتصالات)، مع صفحات هبوط مستقلّة لأبرز المنتجات.
 
 ## التقنيات
 
@@ -33,6 +33,7 @@ npm run build  # ينتج out/ جاهزاً للنشر على Netlify
 | ثاني فارما                    | `content/thani-pharma.ts`          | `app/[locale]/thani-pharma/page.tsx`            |
 | ثاني ماركت                    | `content/thani-market.ts`          | `app/[locale]/thani-market/page.tsx`            |
 | ثاني اثنين انتربرايز         | `content/thani-enterprise.ts`      | `app/[locale]/thani-enterprise/page.tsx`        |
+| ثاني اثنين اتصالات          | `content/thani-telecom.ts`         | `app/[locale]/thani-telecom/page.tsx`           |
 | نصوص الهيدر/الفوتر/التواصل   | `content/shared.ts`                | يُستهلك في `components/Header.tsx` و `Footer.tsx` |
 
 كل ملف محتوى يصدّر كائناً يحتوي على `ar` و `en` — تعدّل النصّ بالعربي والإنجليزي في نفس الملف.
@@ -50,6 +51,7 @@ app/
     thani-pharma/page.tsx
     thani-market/page.tsx
     thani-enterprise/page.tsx
+    thani-telecom/page.tsx
 components/
   Header.tsx, Footer.tsx, LanguageSwitcher.tsx, ContactForm.tsx
   Section.tsx, SectionHeader.tsx, Container.tsx
@@ -66,6 +68,7 @@ content/
   thani-pharma.ts           ← محتوى صفحة ثاني فارما
   thani-market.ts           ← محتوى صفحة ثاني ماركت
   thani-enterprise.ts       ← محتوى صفحة ثاني اثنين انتربرايز
+  thani-telecom.ts          ← محتوى صفحة ثاني اثنين اتصالات
 lib/
   i18n.ts                   ← تعريف اللغات، أداة withLocale لاستبدال الجزء اللغوي في المسار
 public/

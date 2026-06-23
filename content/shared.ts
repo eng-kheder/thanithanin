@@ -22,6 +22,7 @@ export const SHARED = {
       pharma: "ثاني فارما",
       market: "ثاني ماركت",
       enterprise: "ثاني اثنين للشركات",
+      telecom: "ثاني اثنين اتصالات",
     },
     cta: {
       contact: "تواصل معنا",
@@ -58,6 +59,7 @@ export const SHARED = {
       pharma: "Thani Pharma",
       market: "Thani Market",
       enterprise: "Thani Thanin Enterprise",
+      telecom: "Thani Telecom",
     },
     cta: {
       contact: "Contact us",
@@ -92,4 +94,5 @@ export const PRODUCT_ROUTES = {
   pharma: "thani-pharma",
   market: "thani-market",
   enterprise: "thani-enterprise",
+  telecom: "thani-telecom",
 } as const;
