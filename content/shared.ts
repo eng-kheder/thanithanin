@@ -22,7 +22,7 @@ export const SHARED = {
       pharma: "ثاني فارما",
       market: "ثاني ماركت",
       enterprise: "ثاني اثنين للشركات",
-      osolk: "أصولك",
+      telecom: "ثاني اثنين اتصالات",
     },
     cta: {
       contact: "تواصل معنا",
@@ -59,7 +59,7 @@ export const SHARED = {
       pharma: "Thani Pharma",
       market: "Thani Market",
       enterprise: "Thani Thanin Enterprise",
-      osolk: "Osolk",
+      telecom: "Thani Telecom",
     },
     cta: {
       contact: "Contact us",
@@ -94,10 +94,5 @@ export const PRODUCT_ROUTES = {
   pharma: "thani-pharma",
   market: "thani-market",
   enterprise: "thani-enterprise",
+  telecom: "thani-telecom",
 } as const;
-
-/**
- * Osolk has its own external landing page — we link out to it instead of
- * hosting a landing page here.
- */
-export const OSOLK_LANDING_URL = "https://osolk.netlify.app";

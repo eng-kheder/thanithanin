@@ -9,8 +9,6 @@ import type { Locale } from "@/lib/i18n";
 
 type Props = { locale: Locale };
 
-const OSOLK_URL = "https://osolk.netlify.app";
-
 export default function Header({ locale }: Props) {
   const t = shared(locale);
   const [open, setOpen] = useState(false);
@@ -35,9 +33,9 @@ export default function Header({ locale }: Props) {
       external: false,
     },
     {
-      label: t.productMenu.osolk,
-      href: OSOLK_URL,
-      external: true,
+      label: t.productMenu.telecom,
+      href: `/${locale}/${PRODUCT_ROUTES.telecom}`,
+      external: false,
     },
   ];
 

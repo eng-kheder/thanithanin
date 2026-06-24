@@ -2,7 +2,7 @@ import {
   Pill,
   ShoppingBasket,
   Building2,
-  Package2,
+  Smartphone,
   Compass,
   ShieldCheck,
   Layers,
@@ -10,7 +10,7 @@ import {
   Cpu,
   HeartHandshake,
 } from "lucide-react";
-import { PRODUCT_ROUTES, OSOLK_LANDING_URL } from "./shared";
+import { PRODUCT_ROUTES } from "./shared";
 import type { Locale } from "@/lib/i18n";
 
 /**
@@ -114,12 +114,12 @@ const HOME = {
           available: true,
         },
         {
-          icon: Package2,
-          slug: OSOLK_LANDING_URL,
-          nameAr: "أصولك",
-          nameEn: "Osolk",
-          target: "لإدارة الأصول والعهد الطبية",
-          body: "حل متخصّص لإدارة الأصول والعهد الطبية للمنشآت الصحية والمستشفيات. يتابع دورة حياة الأصل من الاستلام حتى الاستبعاد بدقّة وتوثيق كامل.",
+          icon: Smartphone,
+          slug: PRODUCT_ROUTES.telecom,
+          nameAr: "ثاني اثنين اتصالات",
+          nameEn: "Thani Telecom",
+          target: "لمحلّات الجوال وورش الصيانة",
+          body: "منصّة متكاملة لمحلّات إكسسوارات الموبايل وورش الصيانة. تربط المبيعات بالصيانة، الفنيّين بالأرباح، والمخزون بالعملاء — كل جهاز له قصّة من الاستلام حتى التسليم.",
           available: true,
         },
       ],
@@ -226,12 +226,12 @@ const HOME = {
           available: true,
         },
         {
-          icon: Package2,
-          slug: OSOLK_LANDING_URL,
-          nameAr: "أصولك",
-          nameEn: "Osolk",
-          target: "Medical assets & custody management",
-          body: "A specialised solution for medical assets and equipment custody in healthcare facilities. Tracks the full asset lifecycle — from receipt to retirement — with complete documentation.",
+          icon: Smartphone,
+          slug: PRODUCT_ROUTES.telecom,
+          nameAr: "ثاني اثنين اتصالات",
+          nameEn: "Thani Telecom",
+          target: "For mobile shops & repair workshops",
+          body: "An integrated platform for mobile-accessory shops and repair workshops. It links sales to repairs, technicians to profitability, and inventory to customers — every device has a story from intake to delivery.",
           available: true,
         },
       ],
